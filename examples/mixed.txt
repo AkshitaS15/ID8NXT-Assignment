@@ -1,0 +1,2 @@
+1. Refunds go to the original payment method.
+2. Refunds arrive within two business days.
